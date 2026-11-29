@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Below · Privacy</title>
+<style>
+/* VOICE: plain, trustworthy legal notice for a small game studio
+   IDEA: a page from the mine's ledger — calm paper, one gold rule
+   PICTURE: none needed; the policy itself is the content
+   COLOUR and TYPE: night navy ground, warm paper text, gold accent; Crimson-like serif titles, system sans body
+   LAYOUT: one readable column, language switch at top */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#0d1119);--ink:light-dark(#231a10,#efe5d2);--dim:light-dark(#6b5d48,#b2a48c);--gold:#c98a22;--line:light-dark(#e2d6c1,#262c38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 60px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,6vw,44px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+h1 b{color:var(--gold)}
+h2{font-family:Georgia,serif;font-size:21px;margin:28px 0 6px}
+.meta{color:var(--dim);font-size:14px;margin-bottom:22px}
+.lang{display:flex;gap:8px;margin:0 0 22px}
+.lang button{font:inherit;font-size:14px;padding:10px 16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);font-weight:600}
+.lang button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+section[hidden]{display:none}
+hr{border:0;border-top:2px solid var(--gold);width:64px;margin:0 0 20px}
+a{color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+  <h1>GOLD <b>BELOW</b></h1>
+  <div class="meta" id="meta">Privacy Policy · MEA Studio · Effective 29 November 2026</div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="b-en" aria-pressed="true">English</button>
+    <button id="b-tr" aria-pressed="false">Türkçe</button>
+  </div>
+  <hr>
+  <section id="en" lang="en">
+    <h2>The short version</h2>
+    <p>We (MEA Studio) do not collect, store or share your personal data. There are no accounts and no analytics. The game shows <b>optional</b> rewarded video ads, served by Google AdMob, only when you choose to watch one.</p>
+    <h2>Your game progress</h2>
+    <p>Your career save and settings (language, sound, haptics) are stored only on your device. If your device backs up to iCloud, the save is included in that backup under Apple’s own terms. We never receive it.</p>
+    <h2>Advertising</h2>
+    <p>Rewarded ads are optional and never shown without your tap. They are provided by Google AdMob, which may collect your device’s advertising identifier, approximate location from IP address, and ad interaction data to serve, measure and personalise ads. Apple asks for your permission before any tracking (App Tracking Transparency); if you decline, ads are not personalised with the identifier. In the EEA, UK and Switzerland you are asked for consent first and can change it any time in the game under Settings → Ad privacy. Google’s use of data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Buying The Full Expedition gives every ad reward without watching ads.</p>
+    <h2>Purchases</h2>
+    <p>In-app purchases are processed entirely by Apple through the App Store. We do not see or store your payment details. Apple tells the app only which items you own, so it can unlock them and restore them.</p>
+    <h2>Game Center</h2>
+    <p>If you are signed in to Game Center, achievements you earn are reported to Apple’s Game Center service. This is handled by Apple and is subject to Apple’s privacy policy. You can sign out of Game Center in iOS Settings at any time.</p>
+    <h2>Children</h2>
+    <p>The game is rated for all ages. We do not knowingly collect information from children, and ads shown in the game are optional.</p>
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+    <h2>Contact</h2>
+    <p>Questions: <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> (meastudioapp@gmail.com)</p>
+  </section>
+  <section id="tr" lang="tr" hidden>
+    <h2>Kısaca</h2>
+    <p>Biz (MEA Studio) kişisel verini toplamayız, saklamayız veya paylaşmayız. Hesap ve analiz aracı yoktur. Oyunda Google AdMob tarafından sunulan, yalnızca sen izlemeyi seçtiğinde açılan <b>isteğe bağlı</b> ödüllü video reklamlar vardır.</p>
+    <h2>Oyun ilerlemen</h2>
+    <p>Kariyer kaydın ve ayarların (dil, ses, titreşim) yalnızca cihazında saklanır. Cihazın iCloud’a yedekleniyorsa kayıt, Apple’ın kendi koşullarıyla bu yedeğe dahil olur. Bu veri bize hiçbir zaman ulaşmaz.</p>
+    <h2>Reklamlar</h2>
+    <p>Ödüllü reklamlar isteğe bağlıdır ve sen dokunmadan asla gösterilmez. Reklamlar Google AdMob tarafından sunulur; AdMob, reklamları göstermek, ölçmek ve kişiselleştirmek için cihazının reklam kimliğini, IP adresinden yaklaşık konumu ve reklam etkileşim verilerini toplayabilir. Apple, herhangi bir takipten önce iznini ister (Uygulama Takip Şeffaflığı); izin vermezsen reklamlar bu kimlikle kişiselleştirilmez. AB, Birleşik Krallık ve İsviçre’de önce onayın istenir; onayını oyunda Ayarlar → Reklam gizliliği’nden istediğin zaman değiştirebilirsin. Google’ın veri kullanımı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Tam Sefer’i satın alırsan bütün reklam ödülleri reklam izlemeden gelir.</p>
+    <h2>Satın almalar</h2>
+    <p>Uygulama içi satın almaların tamamı App Store üzerinden Apple tarafından işlenir. Ödeme bilgilerini görmeyiz ve saklamayız. Apple uygulamaya yalnızca hangi ürünlere sahip olduğunu bildirir; böylece ürünler açılır ve geri yüklenebilir.</p>
+    <h2>Game Center</h2>
+    <p>Game Center’da oturum açıksa kazandığın başarılar Apple’ın Game Center hizmetine bildirilir. Bu işlem Apple tarafından yürütülür ve Apple’ın gizlilik politikasına tabidir. Game Center oturumunu iOS Ayarlar’dan istediğin zaman kapatabilirsin.</p>
+    <h2>Çocuklar</h2>
+    <p>Oyun her yaş için derecelendirilmiştir. Çocuklardan bilerek bilgi toplamayız; oyundaki reklamlar isteğe bağlıdır.</p>
+    <h2>Değişiklikler</h2>
+    <p>Bu politika değişirse yeni sürüm, yeni yürürlük tarihiyle bu sayfada yayımlanır.</p>
+    <h2>İletişim</h2>
+    <p>Sorular için: <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> (meastudioapp@gmail.com)</p>
+  </section>
+</main>
+<script>
+{
+  const meta = { en: 'Privacy Policy · MEA Studio · Effective 29 November 2026', tr: 'Gizlilik Politikası · MEA Studio · Yürürlük: 29 Kasım 2026' };
+  function set(l) {
+    for (const k of ['en', 'tr']) { document.getElementById(k).hidden = k !== l; document.getElementById('b-' + k).setAttribute('aria-pressed', k === l); }
+    document.getElementById('meta').textContent = meta[l]; document.documentElement.lang = l;
+    try { location.hash = l; } catch (e) { }
+  }
+  document.getElementById('b-en').onclick = () => set('en');
+  document.getElementById('b-tr').onclick = () => set('tr');
+  const h = location.hash.slice(1);
+  set(h === 'tr' || (!h && (navigator.language || '').toLowerCase().startsWith('tr')) ? 'tr' : 'en');
+  addEventListener('hashchange', () => { const x = location.hash.slice(1); if (x === 'en' || x === 'tr') set(x); });
+}
+</script>
+</body>
+</html>
